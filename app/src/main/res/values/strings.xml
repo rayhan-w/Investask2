@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Entrepreneur Investor</string>
+
+    <!-- Login/Register -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Dashboard -->
+    <string name="my_projects">My Projects</string>
+    <string name="discover_projects">Discover Projects</string>
+    <string name="no_projects">No projects yet</string>
+    <string name="add_project">Add Project</string>
+
+    <!-- Project -->
+    <string name="project_title">Project Title</string>
+    <string name="project_type">Project Type</string>
+    <string name="project_description">Project Description</string>
+    <string name="required_investment">Required Investment Amount</string>
+    <string name="submit">Submit</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="bio">Bio</string>
+
+    <!-- Actions -->
+    <string name="invest">Invest</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="logout">Logout</string>
+    <string name="search">Search</string>
+
+    <!-- Messages -->
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="login_success">Login successful!</string>
+    <string name="register_success">Registration successful!</string>
+    <string name="project_added">Project added successfully!</string>
+    <string name="project_updated">Project updated successfully!</string>
+    <string name="profile_updated">Profile updated successfully!</string>
+    <string name="investment_done">Investment Done!</string>
+</resources>
